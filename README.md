@@ -14,6 +14,7 @@
 <p>Tenho interesse em desenvolvimento back-end e engenharia de dados, buscando aprimorar continuamente minhas habilidades e construir soluções eficientes e bem estruturadas.</p>
 <p>Tenho inglês intermediário/B2 e estudo outros idiomas por hobby, como Holandês/Neerlandês, Coreano e LIBRAS.<p>
 <p><a href="https://docs.google.com/document/d/1sPUaPm2NW2uzLnAsGNm7ajOu58BeT7nASj7YTt-Vt0g/edit?usp=sharing">──★˙🍓̟!! Meu currículo</a></p>
+<p>──★˙⚠!! < Portifólio em construção > </p>
 </div>
 
 <h4 align="center">⋆</h4>
